@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+# Env & secrets
+.env
+# Database & data
+backend/data/
+*.db
+*.sqlite3
+# Next.js / Node
+node_modules/
+frontend/.next/
+frontend/out/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.mimocode/
